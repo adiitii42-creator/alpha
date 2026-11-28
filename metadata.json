@@ -1,0 +1,8 @@
+{
+  "name": "Network & Telecom Analytics Hub",
+  "description": "An interactive educational and analytical platform covering Computer Networking, Telecommunication Systems, Simulated Network Telemetry, and A4 PDF Engineering Report Generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
